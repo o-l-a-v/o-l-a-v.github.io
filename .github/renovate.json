@@ -91,11 +91,13 @@
     },
     {
       "automerge": false,
-      "description": "Preserve ranges for package.json engines and packageManager instead of pinning",
+      "description": "Group and preserve ranges for package.json engines, packageManager, and devEngines",
       "groupName": "node and yarn runtime",
       "matchDepTypes": [
         "engines",
         "packageManager",
+        "devEngines.packageManager",
+        "devEngines.runtime",
         "required-node"
       ],
       "matchManagers": [
