@@ -11822,8 +11822,8 @@ __metadata:
   linkType: hard
 
 "schema-utils@npm:^4.3.3":
-  version: 4.8.5
-  resolution: "schema-utils@npm:4.8.5"
+  version: 4.8.6
+  resolution: "schema-utils@npm:4.8.6"
   dependencies:
     "@types/json-schema": "npm:^7.0.15"
     ajv: "npm:^8.20.0"
@@ -11836,7 +11836,7 @@ __metadata:
       optional: true
   bin:
     schema-utils: bin/schema-utils.js
-  checksum: 10c0/fc8b01eef99310cb51efdc7af01d3c00a663f3f1a8f5971165a108ff27a7d1e2eb9300e947456de60bfcd5384a0892ce14054ab64b692fc9c1f60aef97c30d56
+  checksum: 10c0/ec6a7d22cd16e66ba1d8944856c1edb2eb4494b5502c8bfc8717f7f4b1ad7de9703ae03bc47e750787214b08f42941711979b28f12ab0f13b59d9729bd379d04
   languageName: node
   linkType: hard
 
