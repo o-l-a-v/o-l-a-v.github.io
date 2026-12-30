@@ -9593,12 +9593,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.3":
-  version: 11.0.24
-  resolution: "minimatch@npm:11.0.24"
+  version: 11.0.28
+  resolution: "minimatch@npm:11.0.28"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/35a4936a16c2b96b3269c6e357886be23cddd19b755b308fc76727474e870f75ba3f6e8b0f19d5f9e20113ff79ed77722febb27a7ff76f8f71853238af9d2034
+  checksum: 10c0/5b1e8c8c5452ad1f437a9140a45a91d57ad7252947aff1799ee99b9e998ff0da32c4547a9f1649233c0bc37333472f440f397a5dcb15bf14c3e0f46b01732f6b
   languageName: node
   linkType: hard
 
